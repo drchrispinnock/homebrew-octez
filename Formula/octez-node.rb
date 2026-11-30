@@ -2,17 +2,16 @@
 class OctezNode < Formula
   desc "Octez node for Tezos"
   homepage "https://octez.tezos.com/"
-  version "25.3"
+  version "26.0"
   license "MIT"
-  revision 1
 
   on_arm do
-    url "https://github.com/drchrispinnock/homebrew-octez/releases/download/octez-v25.3/octez-node-25.3_1-arm64-macos.tar.gz"
-    sha256 "01fde7705ca7a57a1fec22528e5dcbd9f54c4819f34f813a1327bc8de9e9567d"
+    url "https://github.com/drchrispinnock/homebrew-octez/releases/download/octez-v26.0/octez-node-26.0-arm64-macos.tar.gz"
+    sha256 "384444e9c8a3dca68bb8780f7e2d54b80856eed0157706416851b02f042c59b2"
   end
   on_intel do
-    url "https://github.com/drchrispinnock/homebrew-octez/releases/download/octez-v25.3/octez-node-25.3_1-x86_64-macos.tar.gz"
-    sha256 "3ad382509977d01766f9fea963fc7034724168f709f317a67765fe574ecb9888"
+    url "https://github.com/drchrispinnock/homebrew-octez/releases/download/octez-v26.0/octez-node-26.0-x86_64-macos.tar.gz"
+    sha256 "69177706571b2b0b893b19f43fa038600b321115af71f002ced719af5d939003"
   end
 
   depends_on :macos

@@ -2,17 +2,16 @@
 class OctezVdf < Formula
   desc "Launchd service for the Octez VDF daemon"
   homepage "https://octez.tezos.com/"
-  version "25.3"
+  version "26.0"
   license "MIT"
-  revision 1
 
   on_arm do
-    url "https://github.com/drchrispinnock/homebrew-octez/releases/download/octez-v25.3/octez-vdf-25.3_1-arm64-macos.tar.gz"
-    sha256 "92c922b515ac74bd9d306ce3e736ceede6e7ef43bc7b68bea8d32f64e8b4039a"
+    url "https://github.com/drchrispinnock/homebrew-octez/releases/download/octez-v26.0/octez-vdf-26.0-arm64-macos.tar.gz"
+    sha256 "6ed214718cff787adaa12246eacf6efddc9c8a14a99fd0e871df597095cb6061"
   end
   on_intel do
-    url "https://github.com/drchrispinnock/homebrew-octez/releases/download/octez-v25.3/octez-vdf-25.3_1-x86_64-macos.tar.gz"
-    sha256 "92c922b515ac74bd9d306ce3e736ceede6e7ef43bc7b68bea8d32f64e8b4039a"
+    url "https://github.com/drchrispinnock/homebrew-octez/releases/download/octez-v26.0/octez-vdf-26.0-x86_64-macos.tar.gz"
+    sha256 "6ed214718cff787adaa12246eacf6efddc9c8a14a99fd0e871df597095cb6061"
   end
 
   depends_on :macos

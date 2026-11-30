@@ -2,16 +2,16 @@
 class OctezSigner < Formula
   desc "Octez remote signer for Tezos"
   homepage "https://octez.tezos.com/"
-  version "25.3"
+  version "26.0"
   license "MIT"
 
   on_arm do
-    url "https://github.com/drchrispinnock/homebrew-octez/releases/download/octez-v25.3/octez-signer-25.3-arm64-macos.tar.gz"
-    sha256 "bfd7810a9f0b85c6439fb1dec2cf4b7ff821d77eef6a82d2fc0d7c3771acdc0c"
+    url "https://github.com/drchrispinnock/homebrew-octez/releases/download/octez-v26.0/octez-signer-26.0-arm64-macos.tar.gz"
+    sha256 "c70d17bdcb4a67c3501675770e154c745c37cfc27aaf4ce342c0c3181ebbf1ae"
   end
   on_intel do
-    url "https://github.com/drchrispinnock/homebrew-octez/releases/download/octez-v25.3/octez-signer-25.3-x86_64-macos.tar.gz"
-    sha256 "e8575295fa16d214551ca76381480ce895a6856dd5e87e3f2810cca073046841"
+    url "https://github.com/drchrispinnock/homebrew-octez/releases/download/octez-v26.0/octez-signer-26.0-x86_64-macos.tar.gz"
+    sha256 "ac36b878453c99ca89ce966975c9a80f211df1d8aee1846b692531ffe348bb20"
   end
 
   depends_on :macos

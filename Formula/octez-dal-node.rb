@@ -2,17 +2,16 @@
 class OctezDalNode < Formula
   desc "Octez Data Availability Layer node for Tezos"
   homepage "https://octez.tezos.com/"
-  version "25.3"
+  version "26.0"
   license "MIT"
-  revision 1
 
   on_arm do
-    url "https://github.com/drchrispinnock/homebrew-octez/releases/download/octez-v25.3/octez-dal-node-25.3_1-arm64-macos.tar.gz"
-    sha256 "4f639b7b5a9e2acf0018e84f8399e1a587815891e195c44f7c0d5d7aec4bcada"
+    url "https://github.com/drchrispinnock/homebrew-octez/releases/download/octez-v26.0/octez-dal-node-26.0-arm64-macos.tar.gz"
+    sha256 "c3c1c9a9b2bfd85bca3d7510885fc37f8628bddebe250207a43a8d912a0e5cbc"
   end
   on_intel do
-    url "https://github.com/drchrispinnock/homebrew-octez/releases/download/octez-v25.3/octez-dal-node-25.3_1-x86_64-macos.tar.gz"
-    sha256 "183ea48585633e15c32a1900d583f3ffb5a8356f4f7f4dabc6bf9be53a5e19af"
+    url "https://github.com/drchrispinnock/homebrew-octez/releases/download/octez-v26.0/octez-dal-node-26.0-x86_64-macos.tar.gz"
+    sha256 "75d66d6744dd7719dd315494a589ebccd3cee672389de22915ab76dc7c85e0e6"
   end
 
   depends_on :macos

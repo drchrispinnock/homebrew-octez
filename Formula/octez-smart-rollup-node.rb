@@ -2,11 +2,11 @@
 class OctezSmartRollupNode < Formula
   desc "Octez smart rollup node for Tezos"
   homepage "https://octez.tezos.com/"
-  version "20260724"
+  version "20261113"
   license "MIT"
 
-  url "https://github.com/drchrispinnock/homebrew-octez/releases/download/octez-smart-rollup-node-v20260724/octez-smart-rollup-node-20260724-arm64-macos.tar.gz"
-  sha256 "8faa97dc31eec120290c56d2e2de4398b14848c4b4bd212a8e6d7b331934b523"
+  url "https://github.com/drchrispinnock/homebrew-octez/releases/download/octez-smart-rollup-node-v20261113/octez-smart-rollup-node-20261113-arm64-macos.tar.gz"
+  sha256 "b8b3d1e1b8b68cf9d257fb46f818273d483cc6a2590695febe63abb2af09fdc2"
 
   depends_on :macos
   depends_on arch: :arm64

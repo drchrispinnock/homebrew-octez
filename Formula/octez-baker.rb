@@ -2,17 +2,16 @@
 class OctezBaker < Formula
   desc "Octez baker and accuser for Tezos"
   homepage "https://octez.tezos.com/"
-  version "25.3"
+  version "26.0"
   license "MIT"
-  revision 1
 
   on_arm do
-    url "https://github.com/drchrispinnock/homebrew-octez/releases/download/octez-v25.3/octez-baker-25.3_1-arm64-macos.tar.gz"
-    sha256 "07181aef7fa6f5b3a4927f55afc89bde293d319d5dc0c49e464c6282df26d23a"
+    url "https://github.com/drchrispinnock/homebrew-octez/releases/download/octez-v26.0/octez-baker-26.0-arm64-macos.tar.gz"
+    sha256 "9ae43f30d31273fe2ca3aa39432003a9fdcfadaece05bb68873202c5b318bd3c"
   end
   on_intel do
-    url "https://github.com/drchrispinnock/homebrew-octez/releases/download/octez-v25.3/octez-baker-25.3_1-x86_64-macos.tar.gz"
-    sha256 "21e744ca8cdd4eba100e5bfe8cfd75bad75095929f64d8e04ae2474781a4f088"
+    url "https://github.com/drchrispinnock/homebrew-octez/releases/download/octez-v26.0/octez-baker-26.0-x86_64-macos.tar.gz"
+    sha256 "d3d60f6556f3d5bf28bdb7ff0ff0c38a1fefdaad1f06c6ac7927d09f1e49f1c6"
   end
 
   depends_on :macos

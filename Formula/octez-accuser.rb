@@ -2,17 +2,16 @@
 class OctezAccuser < Formula
   desc "Launchd service for the Octez accuser"
   homepage "https://octez.tezos.com/"
-  version "25.3"
+  version "26.0"
   license "MIT"
-  revision 1
 
   on_arm do
-    url "https://github.com/drchrispinnock/homebrew-octez/releases/download/octez-v25.3/octez-accuser-25.3_1-arm64-macos.tar.gz"
-    sha256 "2db2e35cff2c476e75ee03f2ac593e4832e021ea3576aefc2f78869ce39a4aad"
+    url "https://github.com/drchrispinnock/homebrew-octez/releases/download/octez-v26.0/octez-accuser-26.0-arm64-macos.tar.gz"
+    sha256 "276f7f37a65bce2504fd3135ac64eabda3e0eabc4a806937c05130e3febb7385"
   end
   on_intel do
-    url "https://github.com/drchrispinnock/homebrew-octez/releases/download/octez-v25.3/octez-accuser-25.3_1-x86_64-macos.tar.gz"
-    sha256 "2db2e35cff2c476e75ee03f2ac593e4832e021ea3576aefc2f78869ce39a4aad"
+    url "https://github.com/drchrispinnock/homebrew-octez/releases/download/octez-v26.0/octez-accuser-26.0-x86_64-macos.tar.gz"
+    sha256 "276f7f37a65bce2504fd3135ac64eabda3e0eabc4a806937c05130e3febb7385"
   end
 
   depends_on :macos

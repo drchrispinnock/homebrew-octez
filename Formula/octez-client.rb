@@ -2,16 +2,16 @@
 class OctezClient < Formula
   desc "Octez client, admin client and codec for Tezos"
   homepage "https://octez.tezos.com/"
-  version "25.3"
+  version "26.0"
   license "MIT"
 
   on_arm do
-    url "https://github.com/drchrispinnock/homebrew-octez/releases/download/octez-v25.3/octez-client-25.3-arm64-macos.tar.gz"
-    sha256 "48af57bf6b2b46541d5122be79c69f57910eee67e230a15dd6f6e31428e856c8"
+    url "https://github.com/drchrispinnock/homebrew-octez/releases/download/octez-v26.0/octez-client-26.0-arm64-macos.tar.gz"
+    sha256 "a65833add161e0c3d6494d23555dd57418cfd44cee5b26732db443525af9ae7e"
   end
   on_intel do
-    url "https://github.com/drchrispinnock/homebrew-octez/releases/download/octez-v25.3/octez-client-25.3-x86_64-macos.tar.gz"
-    sha256 "e99f3d04e9962c02d0d0fb329dc340c7eed582f4512f45c5b101ba7033ab7200"
+    url "https://github.com/drchrispinnock/homebrew-octez/releases/download/octez-v26.0/octez-client-26.0-x86_64-macos.tar.gz"
+    sha256 "453d68fb2c2bf72eaf76eed8df9d66434124fe830002d982c503deed1b3cf293"
   end
 
   depends_on :macos
